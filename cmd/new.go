@@ -120,7 +120,7 @@ func (p *Project) cloneRepo() (bool, error) {
 		}
 	}
 
-	fmt.Println("git clone ", p.RepoURL)
+	fmt.Println("git clone", p.RepoURL)
 	cmd := exec.Command("git", "clone", p.RepoURL, p.FolderName)
 	_, err := cmd.CombinedOutput()
 	if err != nil {
